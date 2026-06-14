@@ -7,7 +7,7 @@ Excel version, with formulas, drop-down lists and summary sheets: [AI Risk Regis
 ## How to use
 
 - **Purpose:** Holds every AI risk at Example Academy with its inherent and residual score, owner and treatment.
-- **Sheets:** Register: 50 risks (38 linked to the Annex A examples plus 12 more school scenarios). Summary: counts by level and by Annex C reference. Scales: the scoring scales.
+- **Sheets:** Register: 64 risks (38 linked to the Annex A examples plus 26 more school scenarios). Summary: counts by level and by Annex C reference. Scales: the scoring scales.
 - **Scoring:** Likelihood and impact from 1 to 5. Score = likelihood × impact. Residual = score × (1 − mitigation %), rounded. Bands: 1-4 Low, 5-9 Medium, 10-16 High, 17-25 Very High.
 - **How to fill in:** Edit the shaded cells. Scores, levels and residuals calculate themselves.
 - **Link to SimpleRisk:** Each risk ID matches a risk in SimpleRisk; the control column is the Control Number on the risk.
@@ -66,6 +66,20 @@ Excel version, with formulas, drop-down lists and summary sheets: [AI Risk Regis
 | AIR-048 | Parents learn of AI use from the press, not from the school | Transparency | AI-01 | Process | C.2.11 Transparency and explainability | 2 | 4 | 8 | Medium | A.8.5 | 50% | 4 | Low | Headteacher | Mitigate | Open |
 | AIR-049 | A supplier's cloud outage stops AI-assisted reporting at report time | Availability | AI-02 | External | C.3.5 System hardware issues | 2 | 2 | 4 | Low | A.4.5 | 50% | 2 | Low | Head of IT | Mitigate | Open |
 | AIR-050 | Exam board rules on AI change and the school's practice falls behind | Compliance | AI-02 | External | C.3.1 Complexity of environment | 3 | 4 | 12 | High | A.2.3 | 35% | 8 | Medium | Exams officer | Mitigate | Open |
+| AIR-051 | The early-warning model scores mid-year joiners badly because their history is short | Fairness | AI-01 | System | C.2.3 Availability and quality of training and test data | 3 | 3 | 9 | Medium | A.7.4 | 25% | 7 | Medium | Deputy head (academic) | Mitigate | Open |
+| AIR-052 | A learner's name or candidate number is left in an essay sent to the marking assistant | Privacy | AI-02 | People | C.2.7 Privacy | 3 | 3 | 9 | Medium | A.7.6 | 35% | 6 | Medium | Heads of department | Mitigate | Open |
+| AIR-053 | The marking assistant's feedback uses examples that do not fit learners' lives in Zimbabwe | Bias | AI-02 | System | C.2.5 Fairness | 3 | 2 | 6 | Medium | A.6.2.4 | 20% | 5 | Medium | Heads of department | Mitigate | Open |
+| AIR-054 | A safeguarding disclosure typed into the chatbot is not passed to a person | Safeguarding | AI-03 | System | C.2.9 Safety | 1 | 5 | 5 | Medium | A.6.2.4 | 20% | 4 | Low | Bursar | Mitigate | Open |
+| AIR-055 | The chatbot keeps visitors' chat text longer than the privacy notice says | Privacy | AI-03 | Process | C.2.7 Privacy | 2 | 3 | 6 | Medium | A.7.3 | 35% | 4 | Low | Data protection lead | Mitigate | Open |
+| AIR-056 | AI-drafted worksheets contain made-up facts that are taught as true | Accuracy | AI-04 | People | C.2.8 Robustness | 3 | 3 | 9 | Medium | A.9.2 | 35% | 6 | Medium | Heads of department | Mitigate | Open |
+| AIR-057 | Staff use personal accounts on public AI tools when the school licence is slow or down | Shadow AI | AI-04 | People | C.3.1 Complexity of environment | 3 | 3 | 9 | Medium | A.9.4 | 40% | 5 | Medium | Head of IT | Mitigate | Open |
+| AIR-058 | Pseudonymised borrowing data for the reading recommender is re-identified | Privacy | AI-05 | System | C.2.7 Privacy | 2 | 3 | 6 | Medium | A.7.6 | 35% | 4 | Low | Head of IT | Mitigate | Open |
+| AIR-059 | The reading recommender keeps suggesting the same narrow set of books | Fairness | AI-05 | System | C.3.4 Risk sources related to machine learning | 3 | 2 | 6 | Medium | A.6.2.6 | 25% | 5 | Medium | Librarian | Mitigate | Open |
+| AIR-060 | The open-source library used by the recommender has a known security flaw | Security | AI-05 | External | C.2.10 Security | 2 | 3 | 6 | Medium | A.4.4 | 40% | 4 | Low | Head of IT | Mitigate | Open |
+| AIR-061 | Learners see their AI-writing score and feel accused | Trust | AI-06 | Process | C.3.2 Lack of transparency and explainability | 2 | 3 | 6 | Medium | A.8.2 | 30% | 4 | Low | Deputy head (academic) | Mitigate | Open |
+| AIR-062 | A parent asks why the school flagged their child and the school cannot explain the reason | Transparency | AI-01 | Process | C.2.11 Transparency and explainability | 3 | 3 | 9 | Medium | A.8.5 | 50% | 5 | Medium | Deputy head (academic) | Mitigate | Open |
+| AIR-063 | A new supplier proposal for biometric or emotion-sensing AI is trialled before any assessment | Governance | AI-07 | External | C.3.7 Technology readiness | 2 | 5 | 10 | High | A.5.2 | 45% | 6 | Medium | Headteacher | Mitigate | Open |
+| AIR-064 | AI tool use grows the school's energy and cost footprint unnoticed | Environmental impact | AI-04 | Process | C.2.4 Environmental impact | 2 | 2 | 4 | Low | A.4.5 | 50% | 2 | Low | Bursar | Mitigate | Open |
 
 ## Summary
 
@@ -73,32 +87,32 @@ Excel version, with formulas, drop-down lists and summary sheets: [AI Risk Regis
 
 | Level | Inherent | Residual |
 | --- | --- | --- |
-| Low | 1 | 9 |
-| Medium | 22 | 35 |
-| High | 25 | 6 |
+| Low | 2 | 15 |
+| Medium | 34 | 43 |
+| High | 26 | 6 |
 | Very High | 2 | 0 |
-| Total | 50 | 50 |
+| Total | 64 | 64 |
 
 | Annex C reference | Risks | Average inherent score |
 | --- | --- | --- |
 | C.2.1 Accountability | 5 | 11.4 |
 | C.2.2 AI expertise | 2 | 14 |
-| C.2.3 Availability and quality of training and test data | 2 | 12 |
-| C.2.4 Environmental impact | 1 | 6 |
-| C.2.5 Fairness | 4 | 13.3 |
+| C.2.3 Availability and quality of training and test data | 3 | 11 |
+| C.2.4 Environmental impact | 2 | 5 |
+| C.2.5 Fairness | 5 | 11.8 |
 | C.2.6 Maintainability | 4 | 9.8 |
-| C.2.7 Privacy | 3 | 11 |
-| C.2.8 Robustness | 2 | 14.5 |
-| C.2.9 Safety | 2 | 14 |
-| C.2.10 Security | 2 | 9 |
-| C.2.11 Transparency and explainability | 4 | 6.5 |
-| C.3.1 Complexity of environment | 4 | 10.5 |
-| C.3.2 Lack of transparency and explainability | 1 | 12 |
+| C.2.7 Privacy | 6 | 9 |
+| C.2.8 Robustness | 3 | 12.7 |
+| C.2.9 Safety | 3 | 11 |
+| C.2.10 Security | 3 | 8 |
+| C.2.11 Transparency and explainability | 5 | 7 |
+| C.3.1 Complexity of environment | 5 | 10.2 |
+| C.3.2 Lack of transparency and explainability | 2 | 9 |
 | C.3.3 Level of automation | 4 | 12 |
-| C.3.4 Risk sources related to machine learning | 3 | 11 |
+| C.3.4 Risk sources related to machine learning | 4 | 9.8 |
 | C.3.5 System hardware issues | 2 | 6.5 |
 | C.3.6 System life cycle issues | 4 | 9.8 |
-| C.3.7 Technology readiness | 1 | 6 |
+| C.3.7 Technology readiness | 2 | 8 |
 
 ## Scales
 
