@@ -16,7 +16,7 @@ AI working group time (two meetings a term), an AI literacy training budget, Hea
 | Data protection lead | Automated decisions, children's data, AI in privacy notices | Data protection officer training |
 | Governors | Asking the right questions about AI | Yearly briefing |
 
-Records are in the [AI Literacy and Training Plan](../toolkit/8.%20AI%20Literacy%20and%20Training%20Plan/AI%20Literacy%20and%20Training%20Plan.md).
+The programme is in the [AI Literacy and Training Plan](../toolkit/8.%20AI%20Literacy%20and%20Training%20Plan/AI%20Literacy%20and%20Training%20Plan.md) and completions are recorded in the [AI Training Register](../toolkit/12.%20AIMS%20Registers/AI%20Training%20Register.md).
 
 ## 7.3 Awareness
 
