@@ -2,7 +2,7 @@
 
 *Example Academy · one risk per control example · [back to README](../README.md)*
 
-Each risk is entered in SimpleRisk under Risk Management → Submit Risk, using Classic scoring. The full register, with 12 further scenarios and calculated scores, is in the [AI Risk Register workbook](../toolkit/3.%20AI%20Risk%20Register/AI%20Risk%20Register.md).
+Each risk is entered in SimpleRisk under Risk Management → Submit Risk, using Classic scoring. The full register, with further school scenarios and calculated scores, is in the [AI Risk Register workbook](../toolkit/3.%20AI%20Risk%20Register/AI%20Risk%20Register.md).
 
 | ID | Risk | Control | Annex C | Likelihood | Impact | Owner |
 | --- | --- | --- | --- | --- | --- | --- |
